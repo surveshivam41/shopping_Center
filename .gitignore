@@ -1,0 +1,33 @@
+# ── Credentials / Environment ──────────────────────────────────────────────
+.env
+shopping/includes/config.php
+shopping/admin/include/config.php
+shopping/admin/includes/config.php
+
+# ── User-uploaded product images (add your own after cloning) ──────────────
+shopping/admin/productimages/*/
+shopping/admin/productimages/*.jpg
+shopping/admin/productimages/*.jpeg
+shopping/admin/productimages/*.png
+shopping/admin/productimages/*.gif
+shopping/admin/productimages/*.webp
+
+# ── Brand images (large binaries; paths stored in DB) ──────────────────────
+shopping/brandsimage/*.jpg
+shopping/brandsimage/*.jpeg
+shopping/brandsimage/*.png
+
+# ── OS / IDE artefacts ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Server logs ────────────────────────────────────────────────────────────
+*.log
+error_log
+
+# ── PHP temp / cache ───────────────────────────────────────────────────────
+/tmp/
